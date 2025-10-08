@@ -1,8 +1,7 @@
 import java.util.ArrayList;
-import java.util.List;
 
 public class PayRollSystem {
-  private ArrayList<Employee> employeeList;
+  ArrayList<Employee> employeeList;
 
   public PayRollSystem(){
     employeeList = new ArrayList<>();
@@ -25,6 +24,7 @@ public class PayRollSystem {
     }
   }
 
+ // This is for the displayEmployees
   public void displayEmployees(){
     for(Employee employee: employeeList){
       System.out.println(employee.toString());
