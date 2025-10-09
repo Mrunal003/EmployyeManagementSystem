@@ -11,6 +11,7 @@ public class PayRollSystemTest {
     fullTimeEmployee = new FullTimeEmployee(1, "Mrunal", 2000);
     payRollSystem.addEmployee(fullTimeEmployee);
     assertEquals(1, fullTimeEmployee.getId());
+    assertEquals("Mrunal", fullTimeEmployee.getName());
   }
 
   @Test
